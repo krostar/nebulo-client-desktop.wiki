@@ -22,3 +22,6 @@ To consider the worst case scenario, we are assuming that the adversary is a cho
 * User pretends to be someone he is not
     * Solution: authentication with private RSA key
 
+# Attack Tree
+![](https://www.draw.io/#G0B7R-EWQmqzdhVkdrS3BHTVpyVXM)
+Figure 1: Attack Tree
