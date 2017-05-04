@@ -1,6 +1,6 @@
 The server is a HTTPS server that is a RESTful web server. It has a database that will store user profiles and messages as JSON objects. The server will also sign and issue certificates to users to log in. On SSL Labs, the SSL Report gave our server a grade of A+ in the beginning. However, when we implemented the issuing of certificates, the grade was dropped to B because the "[server's certificate chain is incomplete](https://www.ssllabs.com/ssltest/analyze.html?d=api.nebulo.io&latest)".
 
-# User
+## User
 The following code snippet is the structure that contains the attributes of a user.
 
     type User struct {
