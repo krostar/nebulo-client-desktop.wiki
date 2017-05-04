@@ -1,5 +1,10 @@
 ## Key Exchange
-The TLS Protocol will be implemented for the key exchange component.
+The TLS Handshake Protocol will be implemented for the key exchange component.
+![](https://www.ibm.com/support/knowledgecenter/en/SSFKSJ_7.1.0/com.ibm.mq.doc/sy10660a.gif)
+
+Figure: TLS Handshake Protocol
+Source: IBM
+
 
 ## Encryption
 The message will be encrypted with AES cipher with IV. An HMAC tag will be generated from the AES ciphertext. The concatenated AES and HMAC keys will be encrypted with RSA cipher with OEAP padding. Everything will be put into a JSON object and sent to the server database.
