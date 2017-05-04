@@ -23,6 +23,6 @@ To consider the worst case scenario, we are assuming that the adversary is a cho
     * Solution: authentication with private RSA key
 
 # Attack Tree
-![](https://raw.githubusercontent.com/krostar/nebulo-client-desktop/ec3ad44f6b58d7df0bb2aec5603ab29b72d0b918/Attack%20Tree.png)
+![](https://github.com/AmyYang96/Nebulo-Client/blob/master/Attack%20Tree.png?raw=true)
                            
 Figure 1: Attack Tree
