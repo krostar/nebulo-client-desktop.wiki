@@ -1,5 +1,5 @@
 # Introduction
-Nebulo is an end-to-end chat application that seeks to protect users’ private messages through various security measures.
+Nebulo is an end-to-end chat application that seeks to protect users’ private messages through various security measures. This desktop application will be written in Golang.
 
 # Adversary model
 To consider the worst case scenario, we are assuming that the adversary is a chosen-ciphertext adversary, who can encrypt and decrypt any message.
