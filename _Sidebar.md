@@ -3,4 +3,4 @@
     * [Registration](https://github.com/krostar/nebulo-client-desktop/wiki/Registration)
     * [Login](https://github.com/krostar/nebulo-client-desktop/wiki/Login)
     * [Chatting](https://github.com/krostar/nebulo-client-desktop/wiki/Chatting)
-* [Server]()
+* [Server](https://github.com/krostar/nebulo-client-desktop/wiki/Server)
