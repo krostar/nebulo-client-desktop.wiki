@@ -2,7 +2,8 @@
 The TLS Handshake Protocol will be implemented for the key exchange component.
 ![](https://www.ibm.com/support/knowledgecenter/en/SSFKSJ_7.1.0/com.ibm.mq.doc/sy10660a.gif)
 
-Figure: TLS Handshake Protocol
+Figure: TLS Handshake Protocol              
+
 Source: IBM
 
 
