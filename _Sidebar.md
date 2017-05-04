@@ -4,4 +4,4 @@
     * [Login](https://github.com/krostar/nebulo-client-desktop/wiki/Login)
     * [Chatting](https://github.com/krostar/nebulo-client-desktop/wiki/Chatting)
 * [Server](https://github.com/krostar/nebulo-client-desktop/wiki/Server)
-* [Golib](https://github.com/krostar/nebulo-golib)
+* [Golib](https://github.com/krostar/nebulo-client-desktop/wiki/Golib)
