@@ -18,6 +18,7 @@ When creating a new user, the server will need to sign a certificate to send to 
 
 ### Sign Certificate
 The signed certificate is based on the client's certificate request that was created with the client's private key.
+
 ![](https://raw.githubusercontent.com/AmyYang96/Nebulo-Client/13edde7c847ba4880aa4e9640758a38817afe7e0/sign%20certificate.png)
 
 ### Update User 
